@@ -1,0 +1,53 @@
+﻿famille;sous_groupe;tag;alias
+Calme;Détente;relaxed;mood_relaxed,relaxing,calm,soft,meditative,slow,peaceful,serene,content,trusting
+Calme;Détente;chill;chill out
+Calme;Détente;chillout;chill-out,lounge
+Calme;Détente;mellow;
+Calme;Détente;easy listening;easy,smooth
+Calme;Ambiances;ambient;soundscape,atmospheric
+Calme;Ambiances;acoustic;mood_acoustic
+Calme;Ambiances;beautiful;romantic,love,loving,dream,dreamy
+Calme;Ambiances;instrumental;voice_instrumental
+Folk & Blues;Mélancolie;sad;mood_sad,melancholic,melancholy,emotional,ballad,depressing,lonely,depressed,despair,grief,hurt,guilty,ashamed,vulnerable,empty
+Folk & Blues;Folk;folk;
+Folk & Blues;Folk;country;
+Folk & Blues;Folk;guitar;
+Folk & Blues;Blues & Soul;blues;
+Folk & Blues;Blues & Soul;soul;
+Folk & Blues;Blues & Soul;jazz;
+Pop & Groove;Humeur;happy;mood_happy,positive,upbeat,uplifting,fun,funny,summer,joyful,cheerful,optimistic,hopeful,inspired,inspiring,proud,confident,thankful
+Pop & Groove;Humeur;catchy;hook
+Pop & Groove;Humeur;sexy;sensual,aroused
+Pop & Groove;Pop;pop;
+Pop & Groove;Pop;indie pop;
+Pop & Groove;Groove;funk;
+Pop & Groove;Groove;rnb;r&b,r and b,rhythm and blues
+Pop & Groove;Groove;hip-hop;hip hop,hiphop,rap
+Danse;Fête;party;mood_party,festive,playful,excited,eager,energetic,fast,action
+Danse;Fête;danceable;danceability,groovy
+Danse;Fête;dance;
+Danse;Électro;electronic;mood_electronic
+Danse;Électro;electronica;
+Danse;Électro;electro;
+Danse;Électro;house;
+Danse;Électro;experimental;
+Rock;Indie;alternative;
+Rock;Indie;indie;
+Rock;Indie;indie rock;
+Rock;Rock;rock;
+Rock;Rock;classic rock;
+Rock;Rock;alternative rock;
+Rock;Rock;progressive rock;prog rock,progressive
+Rock;Rock;hard rock;
+Rock;Dur;punk;
+Rock;Dur;heavy metal;heavy
+Rock;Dur;metal;
+Rock;Dur;aggressive;mood_aggressive,angry,furious,mad,hostile,rage
+Contexte;Voix;female vocalists;female vocalist,female vocals
+Contexte;Voix;male vocalists;male vocalist,male vocals
+Contexte;Époque;60s;
+Contexte;Époque;70s;
+Contexte;Époque;80s;
+Contexte;Époque;90s;
+Contexte;Époque;00s;
+Contexte;Époque;oldies;
